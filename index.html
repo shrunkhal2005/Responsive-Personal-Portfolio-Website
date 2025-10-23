@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio website of Shrunkhal Talmale - Web Developer and Programmer" />
+  <title>Shrunkhal Talmale | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Shrunkhal Talmale</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-btn">Toggle Theme</button>
+  </header>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <img src="profile.jpg" alt="Photo of Shrunkhal Talmale" class="profile-pic">
+    <p>Hello! I'm <strong>Shrunkhal Talmale</strong>, a passionate web developer and technology enthusiast. I love creating interactive and responsive websites using HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal website showcasing my skills and work.</p>
+      </div>
+      <div class="project-card">
+        <h3>Weather App</h3>
+        <p>A JavaScript-based app that fetches live weather data using an API.</p>
+      </div>
+      <div class="project-card">
+        <h3>Todo List</h3>
+        <p>An interactive to-do list built with local storage functionality.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+    <p id="form-status"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Shrunkhal Talmale | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
